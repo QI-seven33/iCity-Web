@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- iCity paper / ink palette, sampled from the official app screens -->
+    <color name="icity_paper">#FFF7F6F6</color>
+    <color name="icity_ink">#FF1C1C1E</color>
+    <color name="icity_muted">#FF8E8E93</color>
+    <color name="icity_blue">#FF3D7FD3</color>
+    <color name="icity_blue_pressed">#FF2F6DBE</color>
+    <color name="icity_hairline">#FFE5E4E4</color>
+    <color name="ic_launcher_background">#FFFFFFFF</color>
+</resources>

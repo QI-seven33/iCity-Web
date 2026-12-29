@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Explicit framework splash attributes for Android 12+ alongside the compat library values -->
+    <style name="Theme.ICity.Splash" parent="Theme.SplashScreen">
+        <item name="postSplashScreenTheme">@style/Theme.ICity</item>
+        <item name="windowSplashScreenBackground">@color/icity_paper</item>
+        <item name="windowSplashScreenAnimatedIcon">@mipmap/ic_launcher</item>
+        <item name="android:windowSplashScreenBackground">@color/icity_paper</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@mipmap/ic_launcher</item>
+    </style>
+</resources>

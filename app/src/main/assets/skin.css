@@ -1,0 +1,347 @@
+/* iCity Android shell skin: trims the 2015-era web chrome down to the native iCity look. */
+
+html.icity-app,
+html.icity-app body {
+  -webkit-text-size-adjust: 100%;
+}
+
+body.icty,
+body.icty.login {
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "HarmonyOS Sans SC",
+    "Noto Sans CJK SC", "Noto Sans SC", "MiSans", Roboto, "Helvetica Neue", sans-serif !important;
+  background-color: #f7f6f6;
+  color: #1c1c1e;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* iOS-only promotion and duplicated chrome inside an Android app.
+   Only structural promo blocks are hidden, so links inside user diary
+   posts and comments keep working. */
+.foot-hint,
+.wechat-overlay,
+.foot,
+a.via,
+a[data-share-download] {
+  display: none !important;
+}
+
+/* ---------------------------------------------------------------
+   Cover / sign-in (icity.ly/welcome)
+   --------------------------------------------------------------- */
+.icty-welcome {
+  background: #0e1924 !important;
+}
+
+.icty-welcome .head {
+  height: 100vh !important;
+  min-height: 600px;
+  background-color: #0e1924;
+}
+
+.icty-welcome .head .head-cells {
+  display: flex !important;
+  justify-content: center;
+  padding: 0 22px;
+  text-shadow: none !important;
+}
+
+.icty-welcome .head .head-cells::before,
+.icty-welcome .head .head-cells::after {
+  content: none !important;
+  display: none !important;
+}
+
+.icty-welcome .icty-sprt-w1-icity {
+  margin-top: 0 !important;
+}
+
+.icty-welcome .content {
+  display: none !important;
+}
+
+.icty-welcome .head-cells > .cell:first-child {
+  display: none !important;
+}
+
+.icty-welcome .head-cells > .cell:last-child {
+  float: none !important;
+  width: 100% !important;
+  max-width: 340px;
+  margin: 0 !important;
+  padding: 22px 20px 20px !important;
+  border: 0 !important;
+  border-radius: 28px;
+  background: rgba(16, 22, 30, 0.42);
+  -webkit-backdrop-filter: blur(22px) saturate(1.25);
+  backdrop-filter: blur(22px) saturate(1.25);
+  box-shadow: 0 18px 48px rgba(0, 0, 0, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.14);
+}
+
+.icty-welcome .head-cells > .cell h4 {
+  margin: 0 0 14px !important;
+  font-size: 15px !important;
+  font-weight: 600 !important;
+  line-height: 1.3;
+  letter-spacing: 0.4px;
+  color: rgba(255, 255, 255, 0.92) !important;
+  text-shadow: none !important;
+}
+
+.icty-welcome .head form.icty_user {
+  display: block !important;
+  width: 100% !important;
+}
+
+.icty-welcome .head form.icty_user .form-inputs {
+  margin: 0;
+}
+
+.icty-welcome .head form.icty_user .form-group {
+  margin: 0 0 12px;
+}
+
+.icty-welcome .head form.icty_user .form-control {
+  box-sizing: border-box;
+  height: 48px !important;
+  padding: 0 16px !important;
+  font-size: 16px !important;
+  line-height: 46px;
+  color: #1c1c1e !important;
+  background: rgba(255, 255, 255, 0.94) !important;
+  border: 1px solid transparent !important;
+  border-radius: 24px !important;
+  box-shadow: none !important;
+  outline: none;
+}
+
+.icty-welcome .head form.icty_user .form-control::placeholder {
+  color: #9b9ba1;
+}
+
+.icty-welcome .head form.icty_user .form-control:focus {
+  background: #ffffff !important;
+  border-color: rgba(122, 178, 235, 0.9) !important;
+  box-shadow: 0 0 0 3px rgba(122, 178, 235, 0.32) !important;
+}
+
+.icty-welcome .head form.icty_user .form-actions {
+  margin: 0;
+}
+
+.icty-welcome .head form.icty_user .btn-primary {
+  display: block;
+  box-sizing: border-box;
+  width: 100% !important;
+  height: 48px;
+  margin: 2px 0 0;
+  padding: 0 !important;
+  font-size: 17px !important;
+  font-weight: 600 !important;
+  line-height: 46px;
+  letter-spacing: 2px;
+  color: #ffffff !important;
+  background: #3d86d9 !important;
+  background-image: none !important;
+  border: 0 !important;
+  border-radius: 24px !important;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.22) !important;
+  text-shadow: none !important;
+  filter: none !important;
+}
+
+.icty-welcome .head form.icty_user .btn-primary:active,
+.icty-welcome .head form.icty_user .btn-primary:focus {
+  background: #3374c4 !important;
+  border: 0 !important;
+}
+
+.icty-welcome .head form.icty_user .checkbox {
+  margin: 10px 0 0;
+  padding-left: 2px;
+  min-height: 0;
+}
+
+.icty-welcome .head form.icty_user .checkbox label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding-left: 0 !important;
+  font-size: 14px !important;
+  line-height: 1.4;
+  color: rgba(255, 255, 255, 0.86) !important;
+  text-shadow: none !important;
+}
+
+.icty-welcome .head form.icty_user .checkbox input[type="checkbox"] {
+  position: static !important;
+  width: 18px;
+  height: 18px;
+  margin: 0 !important;
+  opacity: 1 !important;
+  accent-color: #3d86d9;
+}
+
+/* ---------------------------------------------------------------
+   Dedicated sign-in / form-error page (body.login)
+   --------------------------------------------------------------- */
+body.icty.login {
+  background: #f7f6f6 !important;
+}
+
+body.login .container {
+  padding-left: 16px;
+  padding-right: 16px;
+}
+
+body.login .icty-ani {
+  margin: 34px auto 16px;
+}
+
+body.login .login-box {
+  max-width: 340px;
+  margin: 0 auto 30px;
+  padding: 22px 20px 20px;
+  background: #ffffff;
+  border-radius: 26px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+}
+
+body.login .login-box .form-group {
+  margin-bottom: 12px;
+}
+
+body.login .login-box .form-control {
+  box-sizing: border-box;
+  height: 48px;
+  padding: 0 14px;
+  font-size: 16px;
+  color: #1c1c1e;
+  background: #f7f6f6;
+  border: 1px solid #e5e4e4;
+  border-radius: 14px;
+  box-shadow: none;
+}
+
+body.login .login-box .form-control:focus {
+  background: #ffffff;
+  border-color: #9dc2ec;
+  box-shadow: 0 0 0 3px rgba(122, 178, 235, 0.25);
+}
+
+body.login .login-box .form-actions .btn {
+  display: block;
+  width: 100%;
+  height: 48px;
+  margin: 16px 0 0;
+  padding: 0;
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 46px;
+  color: #ffffff;
+  background: #3d86d9;
+  background-image: none;
+  border: 0;
+  border-radius: 24px;
+  text-shadow: none;
+}
+
+body.login .login-box .checkbox {
+  margin: 10px 0 0;
+  padding-left: 2px;
+}
+
+body.login .login-box .checkbox label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding-left: 0;
+  font-size: 14px;
+  color: #48484a;
+}
+
+body.login .login-box .checkbox input[type="checkbox"] {
+  position: static;
+  width: 18px;
+  height: 18px;
+  margin: 0;
+  opacity: 1;
+}
+
+body.login .alt-links {
+  display: none !important;
+}
+
+/* ---------------------------------------------------------------
+   Reading surfaces (profile / diary / world)
+   --------------------------------------------------------------- */
+body.icty .navbar-major {
+  box-shadow: 0 1px 0 rgba(0, 0, 0, 0.04);
+}
+
+body.icty .posts-list > li.epd,
+body.icty .posts-list > li.diary {
+  background: #ffffff;
+}
+
+body.icty img {
+  -webkit-user-drag: none;
+}
+
+body.icty a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* ---------------------------------------------------------------
+   Native accent buttons & small consistency fixes
+   --------------------------------------------------------------- */
+body.icty .btn-success {
+  padding: 9px 22px !important;
+  font-size: 15px !important;
+  font-weight: 600;
+  color: #ffffff !important;
+  background: #3d86d9 !important;
+  background-image: none !important;
+  border: 0 !important;
+  border-radius: 22px !important;
+  text-shadow: none !important;
+  box-shadow: 0 3px 10px rgba(61, 127, 211, 0.28) !important;
+}
+
+body.icty .btn-success:active,
+body.icty .btn-success:focus {
+  background: #3374c4 !important;
+  color: #ffffff !important;
+}
+
+body.icty ul.tps li a {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 11px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: #8e8e93 !important;
+  background: #ececee;
+  border-radius: 11px;
+}
+
+body.icty ul.tps li a .fic {
+  position: static;
+}
+
+
+/* ---------------------------------------------------------------
+   Reply header
+   The site absolutely positions .meta-top (time + "⋯") at the top
+   right of each reply and gives a.user no width limit, so on narrow
+   screens a long nickname runs underneath the time. Keep the
+   nickname to one line with an ellipsis before that corner.
+   --------------------------------------------------------------- */
+body.icty ul.replies-list > li a.user {
+  box-sizing: border-box;
+  max-width: calc(100% - 160px);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  vertical-align: top;
+}
